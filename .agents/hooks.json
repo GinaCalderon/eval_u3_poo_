@@ -1,0 +1,17 @@
+{
+    "validar-java-solid": {
+        "enabled": true,
+        "PreToolUse": [
+            {
+                "matcher": "write_file|edit_file",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "py ./scripts/validar_java.py",
+                        "timeout": 15
+                    }
+                ]
+            }
+        ]
+    }
+}
