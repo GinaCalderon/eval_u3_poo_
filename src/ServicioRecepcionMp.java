@@ -19,8 +19,10 @@ public class ServicioRecepcionMp {
      * retornar false.
      */
     public boolean registrarLote(Recepcion recepcion, RecepcionDetalle detalle) {
-        // TODO 2: Implemente aqui el control estructurado de excepciones y registro.
         try {
+            if (recepcion == null) {
+                throw new DatosRecepcionInvalidosException("La recepcion es obligatoria");
+            }
             validador.validar(detalle);
             recepcion.agregarDetalle(detalle);
             notificador.notificar("Lote registrado: " + detalle.getProducto().getNombre());

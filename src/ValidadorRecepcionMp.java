@@ -12,7 +12,6 @@ public class ValidadorRecepcionMp {
     public void validar(RecepcionDetalle detalle)
             throws DatosRecepcionInvalidosException, PesoFueraDeRangoException {
 
-        // TODO 1: Implemente aqui las clausulas de guarda y excepciones especificas.
         validarObjetos(detalle);
         validarTextos(detalle.getProducto());
         validarPeso(detalle.getPeso(), detalle.getProducto());
